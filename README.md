@@ -3,10 +3,23 @@
 ![Github open](https://img.shields.io/github/issues-raw/hymns-for-worship/issues)
 ![GitHub closed](https://img.shields.io/github/issues-closed-raw/hymns-for-worship/issues?color=blue)
 
-File a bug or feature request for the app!
+We have moved the **Hymns for Worship** issue tracker, feature voting, and community support to our new forum:
 
-- Join the [Discord](https://discord.gg/WBK8s7aYMU) 🎙
-- View the [roadmap](https://github.com/orgs/hymns-for-worship/projects/2/views/1) 👀
+👉 **https://forum.rodydavis.dev/c/hymns-for-worship/7**
+
+All existing open and closed issues from this repository have been migrated to the forum with their full discussion history.
+
+### Please open new posts in the matching subcategory:
+- 🐛 **Issues & Bugs** *(app bugs — tracked until marked Solved)*:
+  https://forum.rodydavis.dev/c/hymns-for-worship/issues-bugs/10
+- 💡 **Feature Requests** *(suggest & upvote features)*:
+  https://forum.rodydavis.dev/c/hymns-for-worship/feature-requests/11
+- ❓ **Help & Questions** *(usage & account support)*:
+  https://forum.rodydavis.dev/c/hymns-for-worship/help-questions/12
+- 🎵 **Hymn Issues** *(lyric typos, tune/meter corrections, missing hymns)*:
+  https://forum.rodydavis.dev/c/hymns-for-worship/hymn-issues/13
+
+This issue tracker is kept as a read-only archive. Please head over to **https://forum.rodydavis.dev** for all new reports and discussions!
 
 ## Beta
 
